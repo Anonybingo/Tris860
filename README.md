@@ -7,7 +7,7 @@
 
 <!-- Animated Typing Sub-Banner -->
 <a href="https://github.com/Tris860">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Computer+Engineering+Student+%40+UR-CST+(Kigali);Full-Stack+%26+IoT+Developer+%40+Tris+Tech+Hub;IEEE+UR+Student+Branch+%2F+Binary+Hub+Innovator;English+%E2%80%A2+French+%E2%80%A2+Kinyarwanda" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=10B981&center=true&vCenter=true&width=840&lines=Computer+Engineering+Student+%40+UR-CST+(Kigali);Full-Stack+%26+IoT+Developer+%40+Tris+Tech+Hub;IEEE+UR+Student+Branch+%2F+Binary+Hub+Innovator;English+%E2%80%A2+French+%E2%80%A2+Kinyarwanda" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -38,10 +38,9 @@
 
 ### `>_` About & Experience
 
-* **Computer Engineering Student at UR-CST (Kigali):** Pursuing an undergraduate degree in Computer and Software Engineering while building full-stack web applications, database systems, and embedded hardware solutions.
-* **Full-Stack & IoT Developer at Tris Tech Hub:** Engineered the **Automated Timing System (ATS)**—a cloud-synced and standalone offline automated school bell system deployed at *École Le Petit Prince*—**PitchSlot** (campus sports reservation platform), **Smart Umuganda**, and **Kigali Road Rules**.
-* **Technical Team Member & Innovator at IEEE UR Student Branch / Binary Hub:** Collaborated on hardware-software integration projects, space-based solar power (**SBSP**) telemetry communications for the **GRACE-1** initiative, and computer vision prototypes.
-* **Languages Spoken:** Fluent in **English**, **French**, and **Kinyarwanda**.
+<div align="center">
+  <img src="./assets/experience.svg" alt="About and Experience Terminal" width="100%" />
+</div>
 
 ---
 
@@ -86,7 +85,7 @@
 <div align="center">
 
 <!-- Animated Repo Ticker -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=34D399&center=true&vCenter=true&width=700&lines=Featured%3A+Automated+Timing+System+(ATS)+%40+%C3%89cole+Le+Petit+Prince;Featured%3A+PitchSlot+%E2%80%A2+Smart+Umuganda+%E2%80%A2+Kigali+Road+Rules;Featured%3A+GRACE-1+SBSP+Telemetry+%26+Computer+Vision+Prototypes" alt="Featured Builds Ticker" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=34D399&center=true&vCenter=true&width=760&lines=Featured%3A+Automated+Timing+System+(ATS)+%40+%C3%89cole+Le+Petit+Prince;Featured%3A+PitchSlot+%E2%80%A2+Smart+Umuganda+%E2%80%A2+Kigali+Road+Rules;Featured%3A+GRACE-1+SBSP+Telemetry+%26+Computer+Vision+Prototypes" alt="Featured Builds Ticker" />
 
 <br/>
 
@@ -120,7 +119,7 @@
 
 <div align="center">
 
-<!-- Animated Contribution Snake (Currently pointed to Anonybingo/Tris860 for preview) -->
+<!-- Animated Contribution Snake (Currently pointed to Anonybingo/Tris860 for preview; change to Tris860/Tris860 after transfer) -->
 <img src="https://raw.githubusercontent.com/Anonybingo/Tris860/output/github-contribution-grid-snake-dark.svg" alt="Animated Contribution Snake" width="100%" />
 
 <br/><br/>
