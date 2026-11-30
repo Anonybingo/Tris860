@@ -100,15 +100,14 @@
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tris860&repo=IGA-1&bg_color=090d11&title_color=10b981&icon_color=34d399&text_color=e6edf3&border_color=10b981&border_radius=12" />
 </a>
 
-</div>
+<br/><br/>
 
-| Project | Organization | Description |
-| :--- | :--- | :--- |
-| **[ATS](https://github.com/Tris860/ATS)** | Tris Tech Hub | Cloud-synced and standalone offline automated school bell system deployed at *École Le Petit Prince* |
-| **PitchSlot** | Tris Tech Hub | Campus sports reservation platform |
-| **Smart Umuganda** | Tris Tech Hub | Civic coordination platform |
-| **Kigali Road Rules** | Tris Tech Hub | Road rules platform |
-| **GRACE-1 SBSP & CV** | IEEE UR / Binary Hub | Space-based solar power (SBSP) telemetry communications & computer vision prototypes |
+<!-- Animated Projects & Deployments Table -->
+<a href="https://github.com/Tris860?tab=repositories">
+  <img src="./assets/projects.svg" alt="Projects and Deployments Terminal" width="100%" />
+</a>
+
+</div>
 
 ---
 
