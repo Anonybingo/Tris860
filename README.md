@@ -1,86 +1,131 @@
 <div align="center">
 
-<!-- Emerald Cyber Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:011c16,45:047857,100:10b981&height=220&section=header&text=Tris860&fontSize=74&fontColor=ecfdf5&animation=fadeIn&fontAlignY=36&desc=Edge-to-Cloud%20Systems%20%26%20Full-Stack%20Engineer%20%7C%20Kigali%2C%20Rwanda&descAlignY=58&descSize=16" width="100%" />
+<!-- Custom Animated TRIS Header -->
+<img src="./assets/header.svg" alt="TRIS Animated Banner" width="100%" />
 
-<!-- High-Signal Value Proposition Typing Banner -->
+<br/>
+
+<!-- Animated Typing Sub-Banner -->
 <a href="https://github.com/Tris860">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=1100&color=10B981&center=true&vCenter=true&width=780&lines=Shipping+Production+IoT+%26+Full-Stack+Systems+That+Work+Offline+%26+In+The+Cloud;ESP32%2FESP8266+Firmware+%E2%80%A2+FastAPI+%26+WebSockets+%E2%80%A2+PostgreSQL+%26+Redis;Deployed+Hardware+%40+%C3%89cole+Le+Petit+Prince+%7C+IEEE+UR+Space+Telemetry;Computer+%26+Software+Engineering+%40+UR-CST+%7C+Tris+Tech+Hub" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=10B981&center=true&vCenter=true&width=720&lines=Computer+Engineering+Student+%40+UR-CST+(Kigali);Full-Stack+%26+IoT+Developer+%40+Tris+Tech+Hub;IEEE+UR+Student+Branch+%2F+Binary+Hub+Innovator;English+%E2%80%A2+French+%E2%80%A2+Kinyarwanda" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Recruiter Credibility & Signal Badges -->
-<img src="https://img.shields.io/badge/Status-Open%20to%20High--Impact%20Roles-10B981?style=for-the-badge&logo=statuspage&logoColor=011c16" />
-<img src="https://img.shields.io/badge/Production-Live%20School%20%26%20Campus%20Systems-059669?style=for-the-badge&logo=checkmarx&logoColor=white" />
-<img src="https://img.shields.io/badge/IEEE%20UR-GRACE--1%20SBSP%20Telemetry-047857?style=for-the-badge&logo=ieee&logoColor=white" />
-<img src="https://img.shields.io/badge/Fluent-EN%20%7C%20FR%20%7C%20RW-065F46?style=for-the-badge&logo=googletranslate&logoColor=white" />
+<!-- Social Media & Contact Bar (Replace placeholders with his real handles) -->
+<a href="https://github.com/Tris860">
+  <img src="https://img.shields.io/badge/GitHub-Tris860-0D1117?style=for-the-badge&logo=github&logoColor=10B981" />
+</a>
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=10B981" />
+</a>
+<a href="https://x.com/YOUR_X_HANDLE">
+  <img src="https://img.shields.io/badge/X-Follow-0D1117?style=for-the-badge&logo=x&logoColor=10B981" />
+</a>
+<a href="https://instagram.com/YOUR_INSTAGRAM">
+  <img src="https://img.shields.io/badge/Instagram-Follow-0D1117?style=for-the-badge&logo=instagram&logoColor=10B981" />
+</a>
+<a href="mailto:YOUR_EMAIL@example.com">
+  <img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" />
+</a>
+<a href="https://github.com/Tris860/myPortfolio">
+  <img src="https://img.shields.io/badge/Portfolio-Website-0D1117?style=for-the-badge&logo=googlechrome&logoColor=10B981" />
+</a>
 
 </div>
 
 ---
 
-### `01 //` Why Hire Me: Edge-to-Cloud Execution
+### `>_` About & Experience
 
-Most developers stay either in the browser or on the breadboard. **I engineer the entire vertical stack**—from bare-metal microcontroller firmware and real-time clock hardware up to asynchronous Python APIs, WebSocket telemetry streams, and responsive web interfaces.
-
-* **Proven Production Ownership:** Designed, built, and deployed the **Automated Timing System (ATS)** at *École Le Petit Prince*—engineered with dual cloud-sync and standalone **DS3231 RTC** offline failover plus **Over-The-Air (OTA)** firmware updates so mission-critical schedules never miss a beat during power or network drops.
-* **Aerospace & R&D Telemetry:** Active technical innovator at **IEEE UR Student Branch / Binary Hub**, architecting telemetry communications for the **GRACE-1 Space-Based Solar Power (SBSP)** initiative alongside applied computer vision prototypes.
-* **Full-Stack Product Delivery:** Built and shipped real-world platforms at **Tris Tech Hub** (**PitchSlot**, **Smart Umuganda**, **Kigali Road Rules**) solving campus booking, civic coordination, and public safety workflows.
+* **Computer Engineering Student at UR-CST (Kigali):** Pursuing an undergraduate degree in Computer and Software Engineering while building full-stack web applications, database systems, and embedded hardware solutions.
+* **Full-Stack & IoT Developer at Tris Tech Hub:** Engineered the **Automated Timing System (ATS)**—a cloud-synced and standalone offline automated school bell system deployed at *École Le Petit Prince*—**PitchSlot** (campus sports reservation platform), **Smart Umuganda**, and **Kigali Road Rules**.
+* **Technical Team Member & Innovator at IEEE UR Student Branch / Binary Hub:** Collaborated on hardware-software integration projects, space-based solar power (**SBSP**) telemetry communications for the **GRACE-1** initiative, and computer vision prototypes.
+* **Languages Spoken:** Fluent in **English**, **French**, and **Kinyarwanda**.
 
 ---
 
-### `02 //` Production Systems & Architecture Deep-Dives
+### 📊 Languages & Small Stat Cards
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="left">🔔 <a href="https://github.com/Tris860/ATS">Automated Timing System (ATS)</a></h4>
-      <p><b>Role:</b> Lead Firmware & Full-Stack Architect<br/>
-      <b>Deployment:</b> Live in production @ <i>École Le Petit Prince</i></p>
-      <p>Hybrid cloud-synced and standalone automated school bell controller built to survive zero-internet environments without time drift.</p>
-      <code>ESP32</code> <code>C++</code> <code>DS3231 RTC</code> <code>OTA</code> <code>WebSockets</code> <code>Python</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="left">🛰️ GRACE-1 SBSP Telemetry & CV</h4>
-      <p><b>Role:</b> Hardware-Software Integration & Telemetry<br/>
-      <b>Affiliation:</b> <i>IEEE UR Student Branch / Binary Hub</i></p>
-      <p>Real-time telemetry pipeline and hardware-software integration for Space-Based Solar Power (SBSP) research, paired with computer vision prototypes.</p>
-      <code>Embedded C/C++</code> <code>Python</code> <code>WebSockets</code> <code>Telemetry</code> <code>CV</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="left">🏟️ PitchSlot — Campus Sports Booking</h4>
-      <p><b>Role:</b> Full-Stack & Database Engineer<br/>
-      <b>Affiliation:</b> <i>Tris Tech Hub</i></p>
-      <p>Conflict-free sports facility reservation and scheduling engine built for high-concurrency student and campus team bookings.</p>
-      <code>FastAPI / Flask</code> <code>PostgreSQL / MySQL</code> <code>Redis</code> <code>JavaScript</code>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="left">🇷🇼 Smart Umuganda & Kigali Road Rules</h4>
-      <p><b>Role:</b> Full-Stack Web Developer<br/>
-      <b>Affiliation:</b> <i>Tris Tech Hub</i></p>
-      <p>Civic engagement platform streamlining community Umuganda coordination alongside an interactive road-safety and traffic rules web application.</p>
-      <code>Python</code> <code>PHP</code> <code>SQL</code> <code>Firebase</code> <code>HTML5 / CSS3</code>
-    </td>
-  </tr>
-</table>
+<div align="center">
 
-<details>
-<summary><b>🔍 Click to Inspect System Architecture: How ATS Guarantees Zero-Downtime Scheduling</b></summary>
+<!-- Compact Language Breakdown Card & GitHub Stats Card -->
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tris860&layout=compact&langs_count=8&bg_color=090d11&title_color=10b981&text_color=e6edf3&border_color=10b981&border_radius=12" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=Tris860&show_icons=true&bg_color=090d11&title_color=10b981&icon_color=34d399&text_color=e6edf3&border_color=10b981&border_radius=12" />
+
+<br/><br/>
+
+<!-- Programming Languages, Frameworks, Databases & Embedded Stack -->
+![Python](https://img.shields.io/badge/Python_(OOP)-090D11?style=flat-square&logo=python&logoColor=10B981)
+![FastAPI](https://img.shields.io/badge/FastAPI-090D11?style=flat-square&logo=fastapi&logoColor=10B981)
+![Flask](https://img.shields.io/badge/Flask-090D11?style=flat-square&logo=flask&logoColor=10B981)
+![JavaScript](https://img.shields.io/badge/JavaScript-090D11?style=flat-square&logo=javascript&logoColor=10B981)
+![C](https://img.shields.io/badge/C-090D11?style=flat-square&logo=c&logoColor=10B981)
+![C++](https://img.shields.io/badge/C%2B%2B-090D11?style=flat-square&logo=cplusplus&logoColor=10B981)
+![PHP](https://img.shields.io/badge/PHP-090D11?style=flat-square&logo=php&logoColor=10B981)
+![MySQL](https://img.shields.io/badge/MySQL-090D11?style=flat-square&logo=mysql&logoColor=34D399)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-090D11?style=flat-square&logo=postgresql&logoColor=34D399)
+![SQLite](https://img.shields.io/badge/SQLite-090D11?style=flat-square&logo=sqlite&logoColor=34D399)
+![MongoDB](https://img.shields.io/badge/MongoDB-090D11?style=flat-square&logo=mongodb&logoColor=34D399)
+![Redis](https://img.shields.io/badge/Redis-090D11?style=flat-square&logo=redis&logoColor=34D399)
+![Firebase](https://img.shields.io/badge/Firebase-090D11?style=flat-square&logo=firebase&logoColor=34D399)
+![Linux](https://img.shields.io/badge/Linux%2FBash-090D11?style=flat-square&logo=linux&logoColor=10B981)
+![Git](https://img.shields.io/badge/Git-090D11?style=flat-square&logo=git&logoColor=10B981)
+![WebSockets](https://img.shields.io/badge/WebSockets-090D11?style=flat-square&logo=socketdotio&logoColor=10B981)
+![ESP32](https://img.shields.io/badge/ESP32%20%2F%20ESP8266-090D11?style=flat-square&logo=espressif&logoColor=10B981)
+![Arduino](https://img.shields.io/badge/Arduino-090D11?style=flat-square&logo=arduino&logoColor=10B981)
+![DS3231 RTC](https://img.shields.io/badge/DS3231%20RTC-090D11?style=flat-square&logo=clockify&logoColor=10B981)
+![OTA Updates](https://img.shields.io/badge/OTA%20Updates-090D11?style=flat-square&logo=icloud&logoColor=10B981)
+
+</div>
+
+---
+
+### 🚀 Featured Repositories & Builds
+
+<div align="center">
+
+<!-- Animated Repo Ticker -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&pause=1200&color=34D399&center=true&vCenter=true&width=700&lines=Featured%3A+Automated+Timing+System+(ATS)+%40+%C3%89cole+Le+Petit+Prince;Featured%3A+PitchSlot+%E2%80%A2+Smart+Umuganda+%E2%80%A2+Kigali+Road+Rules;Featured%3A+GRACE-1+SBSP+Telemetry+%26+Computer+Vision+Prototypes" alt="Featured Builds Ticker" />
+
 <br/>
 
-```text
-┌──────────────────────┐    WebSockets / REST    ┌──────────────────────────┐
-│   Admin Web Portal   │ ◄─────────────────────► │   Cloud Sync & Auth      │
-│  (Schedule & Logs)   │                         │  (FastAPI / Firebase)    │
-└──────────────────────┘                         └────────────┬─────────────┘
-                                                              │
-                                                 OTA Firmware & Schedule Sync
-                                                              │
-                                                              ▼
-┌──────────────────────┐    I2C Bus (Failover)   ┌──────────────────────────┐
-│  DS3231 Precision    │ ◄─────────────────────► │   ESP32 Core Controller  │
-│  RTC + Battery Backup│                         │  (Relay Trigger & Watch) │
-└──────────────────────┘                         └──────────────────────────┘
+<!-- Live GitHub Repository Pin Cards -->
+<a href="https://github.com/Tris860/ATS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tris860&repo=ATS&bg_color=090d11&title_color=10b981&icon_color=34d399&text_color=e6edf3&border_color=10b981&border_radius=12" />
+</a>
+<a href="https://github.com/Tris860/webServer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tris860&repo=webServer&bg_color=090d11&title_color=10b981&icon_color=34d399&text_color=e6edf3&border_color=10b981&border_radius=12" />
+</a>
+<a href="https://github.com/Tris860/myPortfolio">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tris860&repo=myPortfolio&bg_color=090d11&title_color=10b981&icon_color=34d399&text_color=e6edf3&border_color=10b981&border_radius=12" />
+</a>
+<a href="https://github.com/Tris860/IGA-1">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Tris860&repo=IGA-1&bg_color=090d11&title_color=10b981&icon_color=34d399&text_color=e6edf3&border_color=10b981&border_radius=12" />
+</a>
+
+</div>
+
+| Project | Organization | Description |
+| :--- | :--- | :--- |
+| **[ATS](https://github.com/Tris860/ATS)** | Tris Tech Hub | Cloud-synced and standalone offline automated school bell system deployed at *École Le Petit Prince* |
+| **PitchSlot** | Tris Tech Hub | Campus sports reservation platform |
+| **Smart Umuganda** | Tris Tech Hub | Civic coordination platform |
+| **Kigali Road Rules** | Tris Tech Hub | Road rules platform |
+| **GRACE-1 SBSP & CV** | IEEE UR / Binary Hub | Space-based solar power (SBSP) telemetry communications & computer vision prototypes |
+
+---
+
+### 🐍 Animated Commit History
+
+<div align="center">
+
+<!-- Animated Contribution Snake (Generated by .github/workflows/snake.yml) -->
+<img src="https://raw.githubusercontent.com/Tris860/Tris860/output/github-contribution-grid-snake-dark.svg" alt="Animated Contribution Snake" width="100%" />
+
+<br/>
+
+<!-- Animated Contribution Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Tris860&bg_color=090d11&color=34d399&line=10b981&point=ecfdf5&area=true&area_color=059669&hide_border=false&border_color=10b981" width="98%" />
+
+</div>
