@@ -12,24 +12,21 @@
 
 <br/>
 
-<!-- Social Media & Contact Bar (Replace placeholders with his real handles) -->
+<!-- Social Media & Contact Bar -->
 <a href="https://github.com/Tris860">
   <img src="https://img.shields.io/badge/GitHub-Tris860-0D1117?style=for-the-badge&logo=github&logoColor=10B981" />
 </a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=10B981" />
+<a href="https://tris860.github.io/myPortifolio">
+  <img src="https://img.shields.io/badge/Portfolio-Live%20Site-0D1117?style=for-the-badge&logo=googlechrome&logoColor=10B981" />
 </a>
-<a href="https://x.com/YOUR_X_HANDLE">
-  <img src="https://img.shields.io/badge/X-Follow-0D1117?style=for-the-badge&logo=x&logoColor=10B981" />
+<a href="https://instagram.com/other1541">
+  <img src="https://img.shields.io/badge/Instagram-%40other1541-0D1117?style=for-the-badge&logo=instagram&logoColor=10B981" />
 </a>
-<a href="https://instagram.com/YOUR_INSTAGRAM">
-  <img src="https://img.shields.io/badge/Instagram-Follow-0D1117?style=for-the-badge&logo=instagram&logoColor=10B981" />
+<a href="mailto:sezeranoshimo@gmail.com">
+  <img src="https://img.shields.io/badge/Email-sezeranoshimo%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" />
 </a>
-<a href="mailto:YOUR_EMAIL@example.com">
-  <img src="https://img.shields.io/badge/Email-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" />
-</a>
-<a href="https://github.com/Tris860/myPortfolio">
-  <img src="https://img.shields.io/badge/Portfolio-Website-0D1117?style=for-the-badge&logo=googlechrome&logoColor=10B981" />
+<a href="tel:+250795202161">
+  <img src="https://img.shields.io/badge/Tel-0795202161-0D1117?style=for-the-badge&logo=googlemessages&logoColor=10B981" />
 </a>
 
 </div>
