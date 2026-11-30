@@ -26,7 +26,7 @@
   <img src="https://img.shields.io/badge/Email-sezeranoshimo%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=10B981" />
 </a>
 <a href="tel:+250795202161">
-  <img src="https://img.shields.io/badge/Tel-0795202161-0D1117?style=for-the-badge&logo=googlemessages&logoColor=10B981" />
+  <img src="https://img.shields.io/badge/Tel-%2B250795202161-0D1117?style=for-the-badge&logo=googlemessages&logoColor=10B981" />
 </a>
 
 </div>
